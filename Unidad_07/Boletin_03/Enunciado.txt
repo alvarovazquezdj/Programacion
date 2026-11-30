@@ -1,0 +1,109 @@
+Ejercicio 1. Clase Empleado
+
+Crea una clase Empleado que represente a un trabajador de una empresa.
+Atributo	Tipo	Validación
+codigo	String	No modificable desde otras clases
+nombre	String	No puede estar vacío
+edad	int	Entre 18 y 70 años
+salario	double	Mayor que cero
+
+Implementa un constructor que reciba todos los atributos y los getters y setters que consideres necesarios.
+
+Si los datos iniciales no son válidos, se utilizarán los valores "Desconocido", 18 años y 1200 euros, según corresponda.
+
+Implementa también los métodos:
+public void aumentarSalario(double porcentaje)
+public void mostrarInformacion()
+
+
+El aumento salarial solo se realizará si el porcentaje es positivo.
+
+Crea dos empleados desde main y comprueba que las validaciones funcionan correctamente.
+
+************************************************************************************
+Ejercicio 2. Clase Producto
+
+Recupera la clase Producto de la sesión anterior y modifica sus atributos para aplicar la encapsulación.
+Atributo	Tipo		Restricción
+codigo		String		No modificable desde otras clases
+nombre		String		No vacío
+precio		double		Mayor o igual que cero
+unidades	int			Mayor o igual que cero
+
+Mantén los tres constructores de la sesión anterior e incorpora las validaciones necesarias.
+
+El nombre inválido se sustituirá inicialmente por "Sin nombre" y los valores numéricos inválidos por cero.
+
+Implementa los getters necesarios. Las unidades no tendrán setter y únicamente podrán modificarse mediante los métodos:
+public void reponer(int cantidad)
+public boolean vender(int cantidad)
+
+El método vender() devolverá true si la venta se ha realizado correctamente y false en caso contrario.
+
+Implementa también:
+public void aplicarDescuento(double porcentaje)
+public double calcularValorStock()
+public void mostrarInformacion()
+
+El descuento deberá estar comprendido entre 0 y 100.
+
+Comprueba desde main que no se pueden realizar ventas superiores al stock disponible ni aplicar descuentos incorrectos.
+
+************************************************************************************
+Ejercicio 3. Clase Alumno
+
+Crea una clase Alumno con los siguientes atributos privados:
+private String expediente;
+private String nombre;
+private double nota1;
+private double nota2;
+private double nota3;
+
+El expediente no podrá modificarse desde otras clases. El nombre no podrá estar vacío y las notas deberán estar comprendidas entre 0 y 10.
+
+Implementa dos constructores:
+- Uno que reciba todos los atributos.
+- Otro que reciba únicamente el expediente y el nombre, inicializando las notas a cero.
+Los nombres iniciales inválidos se sustituirán por "Desconocido" y las notas iniciales inválidas por cero.
+
+Crea un método auxiliar privado:
+private boolean esNotaValida(double nota)
+
+
+Utiliza este método desde los setters de las tres notas.
+
+Implementa también los métodos:
+public double calcularMedia()
+public boolean estaAprobado()
+public void mostrarBoletin()
+
+
+En main, crea tres alumnos y comprueba el comportamiento de los objetos al intentar asignar notas válidas e inválidas.
+
+************************************************************************************
+Ejercicio 4. Clase Termostato
+
+Se desea desarrollar un programa para controlar un termostato inteligente.
+
+La clase tendrá los siguientes atributos privados:
+Atributo	Tipo	Restricción
+temperaturaActual	double	Entre -20 y 60 grados
+temperaturaObjetivo	double	Entre 15 y 30 grados
+encendido	boolean	Inicialmente false
+
+Implementa un constructor que reciba las dos temperaturas. Si no son válidas, se utilizarán 20 y 22 grados, respectivamente.
+
+La clase deberá proporcionar las siguientes operaciones:
+public void encender()
+public void apagar()
+public void setTemperaturaActual(double temperatura)
+public void setTemperaturaObjetivo(double temperatura)
+public boolean necesitaCalentar()
+public boolean necesitaEnfriar()
+public void mostrarEstado()
+
+El termostato necesitará calentar cuando esté encendido y la temperatura actual sea inferior a la objetivo. Necesitará enfriar cuando esté encendido y la temperatura actual sea superior a la objetivo.
+
+No se permitirá modificar directamente el atributo encendido mediante un setter.
+
+Crea un programa principal con un menú que permita probar todas las operaciones del termostato.
