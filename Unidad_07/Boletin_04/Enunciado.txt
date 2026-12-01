@@ -1,0 +1,118 @@
+Ejercicio 1. Ampliación de la biblioteca
+
+Amplía la aplicación desarrollada en clase incorporando los siguientes métodos a Biblioteca.
+
+a) Mostrar libros disponibles
+public void mostrarDisponibles()
+
+Mostrará únicamente los libros que no están prestados.
+
+b) Buscar libros por autor
+public void buscarPorAutor(String autor)
+
+Mostrará todos los libros de un determinado autor, ignorando mayúsculas y minúsculas.
+
+c) Eliminar un libro
+public boolean eliminarLibro(String isbn)
+
+El método deberá buscar el libro por ISBN y eliminarlo del array, teniendo en cuenta las siguientes condiciones:
+- No se podrá eliminar un libro prestado.
+- Los elementos posteriores deberán desplazarse una posición hacia la izquierda.
+- La última posición ocupada deberá establecerse a null.
+- Se actualizará el número de libros almacenados.
+- Devolverá true si se ha eliminado correctamente y false en caso contrario.
+d) Mostrar estadísticas
+public void mostrarEstadisticas()
+
+Mostrará el número total de libros, los prestados, los disponibles y el espacio libre de la biblioteca.
+
+Comprueba todos los métodos desde main.
+
+******************************************************************************************************
+Ejercicio 2. Gestión de un equipo deportivo
+
+Se desea desarrollar una aplicación para gestionar los jugadores de un equipo deportivo.
+
+Clase Jugador
+Atributo	Tipo
+dorsal		int
+nombre		String
+posicion	String
+goles		int
+
+El dorsal no podrá modificarse desde otras clases y los goles se inicializarán a cero.
+
+Implementa los getters necesarios y los métodos:
+public void marcarGol()
+public void mostrarInformacion()
+
+Clase Equipo
+Tendrá los atributos nombre, Jugador[] jugadores y numJugadores.
+
+El constructor recibirá el nombre del equipo y su capacidad máxima.
+
+Implementa los siguientes métodos:
+public boolean ficharJugador(Jugador jugador)
+public Jugador buscarJugador(int dorsal)
+public boolean registrarGol(int dorsal)
+public int calcularTotalGoles()
+public Jugador obtenerMaximoGoleador()
+public void mostrarPlantilla()
+
+No se permitirán dorsales duplicados ni superar la capacidad máxima del equipo.
+
+Si varios jugadores tienen el mismo número máximo de goles, se devolverá el primero. Si no hay jugadores, se devolverá null.
+
+En main, crea un equipo, incorpora cinco jugadores, registra varios goles y muestra las estadísticas.
+
+******************************************************************************************************
+Ejercicio 3. Gestión de un almacén
+
+Recupera la clase Producto de la sesión anterior.
+
+Crea una clase Almacen que permita gestionar un array de productos.
+
+Atributos:
+private String nombre;
+private Producto[] productos;
+private int numProductos;
+
+Implementa los siguientes métodos:
+Método	Funcionalidad
+agregarProducto(Producto producto)	Añade un producto si hay espacio y no existe su código.
+buscarProducto(String codigo)	Devuelve el producto encontrado o null.
+venderProducto(String codigo, int cantidad)	Realiza una venta si existe suficiente stock.
+reponerProducto(String codigo, int cantidad)	Aumenta las unidades del producto indicado.
+calcularValorInventario()	Calcula el valor económico de todos los productos almacenados.
+mostrarProductosAgotados()	Muestra los productos sin existencias.
+obtenerProductoMasCaro()	Devuelve el producto con mayor precio unitario o null si el almacén está vacío.
+mostrarInventario()	Muestra todos los productos almacenados.
+
+Las operaciones de venta y reposición deberán reutilizar los métodos definidos en la clase Producto.
+
+Crea un programa principal con un menú que permita probar todas las operaciones del almacén.
+
+******************************************************************************************************
+Ejercicio 4. Gestión de un aula
+
+Recupera la clase Alumno de la sesión anterior, que contiene un expediente, un nombre y tres notas.
+
+Crea una clase Aula que almacene un conjunto de alumnos mediante un array de objetos.
+
+Implementa los siguientes métodos:
+public boolean matricularAlumno(Alumno alumno)
+public Alumno buscarAlumno(String expediente)
+public boolean eliminarAlumno(String expediente)
+public double calcularMediaGrupo()
+public Alumno obtenerMejorAlumno()
+public int contarAprobados()
+public int contarSuspensos()
+public void mostrarBoletines()
+public Alumno[] obtenerAlumnosAprobados()
+
+
+El último método deberá crear y devolver un nuevo array que contenga únicamente los alumnos aprobados. El tamaño del array deberá coincidir exactamente con el número de alumnos aprobados.
+
+Si el aula está vacía, la media será cero y obtenerMejorAlumno() devolverá null.
+
+No se permitirán expedientes duplicados.
