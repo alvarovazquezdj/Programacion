@@ -74,16 +74,11 @@ public class Ejercicio_02 {
                     return jugador;
                 }
             }
-
             return null;
         }
 
         public boolean ficharJugador(Jugador jugador) {
-            if (numJugadores >= jugadores.length) {
-                return false;
-            }
-            
-            if (buscarJugador(jugador.getDorsal()) != null) {
+            if (numJugadores >= jugadores.length || buscarJugador(jugador.getDorsal()) != null) {
                 return false;
             }
 
@@ -123,9 +118,9 @@ public class Ejercicio_02 {
         j5.marcarGol();
 
         Jugador[] jugadores = { j1, j2, j3, j4, j5 };
-
         Equipo e1 = new Equipo("Lagartijas", jugadores, 5);
 
         e1.mostrarPlantilla();
+        
     }
 }
