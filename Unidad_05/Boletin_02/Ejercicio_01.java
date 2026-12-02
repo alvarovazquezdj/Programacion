@@ -1,3 +1,5 @@
+package Unidad_05.Boletin_02;
+
 public class Ejercicio_01 {
         public static void main(String[] args) {
                 int array[] = { 10, 20, 30, 40, 50 };

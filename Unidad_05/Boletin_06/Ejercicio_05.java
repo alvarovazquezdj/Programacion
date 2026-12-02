@@ -1,3 +1,5 @@
+package Unidad_05.Boletin_06;
+
 import java.util.Arrays;
 
 public class Ejercicio_05 {

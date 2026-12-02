@@ -1,3 +1,5 @@
+package Unidad_06.Boletin_FINAL;
+
 import java.util.Arrays;
 import java.util.Random;
 import java.util.Scanner;

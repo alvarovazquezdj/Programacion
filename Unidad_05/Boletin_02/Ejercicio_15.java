@@ -1,4 +1,6 @@
-﻿import java.util.Scanner;
+package Unidad_05.Boletin_02;
+
+import java.util.Scanner;
 
 public class Ejercicio_15 {
         public static void main(String[] args) {

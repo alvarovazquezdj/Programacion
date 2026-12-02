@@ -1,3 +1,5 @@
+package Unidad_05.Boletin_07;
+
 import java.util.Arrays;
 import java.util.Scanner;
 

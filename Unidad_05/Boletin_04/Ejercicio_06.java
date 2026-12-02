@@ -1,3 +1,4 @@
+package Unidad_05.Boletin_04;
 
 import java.util.Scanner;
 

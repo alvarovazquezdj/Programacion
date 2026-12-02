@@ -1,5 +1,5 @@
+package Unidad_07.Boletin_04;
 
-import java.util.Arrays;
 
 public class Ejercicio_04 {
 
@@ -144,8 +144,6 @@ public class Ejercicio_04 {
                 numAlumnos--;
             }
 
-
-
             return false;
         }
 
@@ -169,7 +167,15 @@ public class Ejercicio_04 {
         aula1.matricularAlumno(a2);
         aula1.matricularAlumno(a3);
 
-        System.out.println(aula1.getNumAlumnos());
-        System.out.println(Arrays.toString(aula1.getAlumnos()));
+
+
+       for (int i = 0; i < aula1.getNumAlumnos(); i++) {
+         System.out.println(aula1.getAlumnos()[i].getExpediente());
+       }
+
+       
+
+
+
     }
 }

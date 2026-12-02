@@ -1,4 +1,5 @@
-﻿
+package Unidad_05.Boletin_02;
+
 
 public class Ejercicio_06 {
         public static void main(String[] args) {

@@ -1,3 +1,5 @@
+package Unidad_05.Boletin_06;
+
 public class Ejercicio_06 {
 
     static void main(String[] args) {

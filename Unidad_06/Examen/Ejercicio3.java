@@ -1,3 +1,5 @@
+package Unidad_06.Examen;
+
 import java.util.Arrays;
 import java.util.Scanner;
 

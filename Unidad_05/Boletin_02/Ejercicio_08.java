@@ -1,4 +1,5 @@
-﻿
+package Unidad_05.Boletin_02;
+
 public class Ejercicio_08 {
         public static void main(String[] args) {
                 int array[] = {6, 3, 4, 5, 7, 1, 0, 9};

@@ -1,3 +1,5 @@
+package Unidad_06.Boletin_FINAL;
+
 import java.util.Scanner;
 
 public class Ejercicio_11 {

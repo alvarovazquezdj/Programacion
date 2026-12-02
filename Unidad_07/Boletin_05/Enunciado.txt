@@ -1,0 +1,179 @@
+Ejercicio 1. Identificación de miembros estáticos y de instancia
+
+Indica cuáles de los siguientes atributos y métodos deberían ser estáticos y justifica tu respuesta.
+Clase	Atributo o método
+Coche	Matrícula
+Coche	Velocidad actual
+Coche	Número total de coches creados // Estatico
+Coche	acelerar()
+Coche	getTotalCoches() // Estatico
+Calculadora	calcularRaizCuadrada(double numero) //Estatico
+CuentaBancaria	Saldo
+CuentaBancaria	Siguiente número de cuenta disponible //Estatico
+CuentaBancaria	retirar(double cantidad)
+Conversor	convertirMetrosACentimetros(double metros) //Estatico
+Biblioteca	Número de libros almacenados
+Biblioteca	Número total de bibliotecas creadas  // Estatico
+
+***********************************************************************************
+Ejercicio 2. Clase Conversor
+
+Crea una clase de utilidades llamada Conversor que permita realizar diferentes conversiones de unidades.
+
+Define las siguientes constantes estáticas:
+public static final double KM_POR_MILLA = 1.609344;
+public static final int METROS_POR_KILOMETRO = 1000;
+public static final int SEGUNDOS_POR_HORA = 3600;
+
+Implementa los siguientes métodos estáticos:
+Método	Funcionalidad
+kilometrosAMillas(double km)	Convierte kilómetros en millas.
+millasAKilometros(double millas)	Convierte millas en kilómetros.
+kilometrosAMetros(double km)	Convierte kilómetros en metros.
+horasASegundos(double horas)	Convierte horas en segundos.
+celsiusAFahrenheit(double celsius)	Convierte grados Celsius en Fahrenheit.
+fahrenheitACelsius(double fahrenheit)	Convierte grados Fahrenheit en Celsius.
+
+Las fórmulas de conversión de temperaturas son:
+F= (C*(9/5))+32
+
+C=(F-32)*(5/9)
+
+
+Declara un constructor privado para impedir que se creen objetos de esta clase.
+
+Desde main, prueba todos los métodos sin instanciar ningún objeto Conversor.
+
+***********************************************************************************
+Ejercicio 3. Gestión de cuentas bancarias
+
+Recupera la clase CuentaBancaria de las sesiones anteriores y modifícala para incorporar miembros estáticos.
+
+Cada cuenta tendrá los siguientes atributos de instancia:
+- Número de cuenta.
+- Titular.
+- Saldo.
+
+Además, la clase tendrá los siguientes atributos estáticos:
+private static int siguienteNumero = 1000;
+private static int totalCuentas = 0;
+private static double tipoInteres = 2.5;
+
+
+El número de cuenta se generará automáticamente en el constructor, comenzando por 1000.
+
+Implementa los siguientes métodos:
+Método	Funcionalidad
+getTotalCuentas()	Devuelve el número de cuentas creadas.
+getTipoInteres()	Devuelve el tipo de interés común.
+setTipoInteres(double interes)	Modifica el interés de todas las cuentas.
+aplicarIntereses()	Aumenta el saldo de la cuenta según el interés vigente.
+ingresar(double cantidad)	Aumenta el saldo.
+retirar(double cantidad)	Retira dinero si existe saldo suficiente.
+mostrarInformacion()	Muestra los datos de la cuenta.
+
+El tipo de interés deberá estar comprendido entre 0 y 10.
+
+Determina qué métodos deben ser estáticos y cuáles deben ser de instancia.
+
+Desde main, crea tres cuentas, realiza diferentes operaciones, modifica el tipo de interés común y aplica los intereses a las tres cuentas.
+
+***********************************************************************************
+Ejercicio 4. Clase de utilidades para arrays
+
+Crea una clase llamada UtilidadesArray que permita realizar operaciones sobre arrays de números enteros.
+
+Todos los métodos serán estáticos.
+public static int sumar(int[] numeros)
+public static double calcularMedia(int[] numeros)
+public static int obtenerMaximo(int[] numeros)
+public static int obtenerMinimo(int[] numeros)
+public static int contarPares(int[] numeros)
+public static int buscar(int[] numeros, int valor)
+public static int[] obtenerPares(int[] numeros)
+public static int[] invertir(int[] numeros)
+
+El método buscar() devolverá la posición de la primera aparición del valor o -1 si no existe.
+El método obtenerPares() devolverá un nuevo array cuyo tamaño coincida exactamente con el número de elementos pares.
+El método invertir() devolverá un nuevo array con los elementos en orden inverso, sin modificar el original.
+
+Para los métodos de máximo, mínimo y media, se presupone que el array recibido contiene al menos un elemento.
+
+Comprueba todos los métodos desde una clase Principal.
+
+***********************************************************************************
+Ejercicio 5. Gestión de productos con IVA compartido
+
+Recupera la clase Producto desarrollada en las sesiones anteriores.
+
+Cada producto tendrá un identificador, un nombre, un precio sin IVA y un número de unidades disponibles.
+
+Incorpora los siguientes atributos estáticos:
+private static int siguienteId = 1;
+private static int totalProductos = 0;
+private static double porcentajeIVA = 21;
+
+public static final int STOCK_MINIMO = 5;
+
+Para simplificar el ejercicio, todos los productos utilizarán el mismo porcentaje de IVA.
+
+Implementa los siguientes métodos:
+Método									Funcionalidad
+getTotalProductos()						Devuelve el número de productos creados.
+getPorcentajeIVA()						Devuelve el porcentaje de IVA actual.
+setPorcentajeIVA(double porcentaje)		Modifica el IVA común.
+calcularPrecioConIVA()					Calcula el precio final del producto.
+calcularValorStock()					Calcula el valor del stock incluyendo el IVA.
+necesitaReposicion()					Indica si las unidades son inferiores al stock mínimo.
+reponer(int cantidad)					Aumenta las unidades disponibles.
+vender(int cantidad)					Reduce las unidades si existe suficiente stock.
+mostrarInformacion()					Muestra todos los datos del producto.
+
+El porcentaje de IVA deberá estar comprendido entre 0 y 100.
+
+En main, crea un array de cinco productos y realiza las siguientes operaciones:
+1. Mostrar todos los productos con su precio final.
+2. Mostrar los productos que necesitan reposición.
+3. Calcular el valor total del inventario.
+4. Modificar el porcentaje de IVA al 10 %.
+5. Volver a mostrar los precios y calcular el valor total del inventario.
+6. Mostrar el número total de productos creados.
+
+***********************************************************************************
+Ejercicio 6. Gestión de reservas de un cine
+
+Desarrolla una aplicación que permita gestionar diferentes salas de un cine.
+
+Clase Sala
+Atributo				Tipo
+numeroSala				int
+pelicula				String
+capacidad				int
+entradasVendidas		int
+
+Además, tendrá los siguientes atributos estáticos:
+private static int siguienteNumeroSala = 1;
+private static int totalSalas = 0;
+private static int totalEntradasVendidas = 0;
+private static double recaudacionTotal = 0;
+private static double precioEntrada = 8.50;
+
+Implementa los métodos:
+public boolean venderEntradas(int cantidad)
+public int getEntradasDisponibles()
+public double calcularPorcentajeOcupacion()
+public void mostrarInformacion()
+public static int getTotalSalas()
+public static int getTotalEntradasVendidas()
+public static double getRecaudacionTotal()
+public static double getPrecioEntrada()
+public static void setPrecioEntrada(double precio)
+
+Condiciones:
+- Cada sala tendrá un número asignado automáticamente.
+- No se podrán vender más entradas que las disponibles.
+- No se admitirán cantidades negativas ni cero.
+- Cada venta actualizará tanto los datos de la sala como los contadores generales del cine.
+- El precio de la entrada será común a todas las salas y deberá ser positivo.
+- Los cambios de precio afectarán únicamente a las ventas futuras, no a la recaudación ya registrada.
+Desde main, crea tres salas y un menú que permita vender entradas, consultar la ocupación de cada sala, modificar el precio y mostrar las estadísticas generales del cine.

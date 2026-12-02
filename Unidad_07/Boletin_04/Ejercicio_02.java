@@ -1,3 +1,5 @@
+package Unidad_07.Boletin_04;
+
 public class Ejercicio_02 {
     public static class Jugador {
         private int dorsal;

@@ -1,3 +1,5 @@
+package Unidad_07.Boletin_03;
+
 public class Ejercicio_01 {
     public static class Empleado {
         private String codigo;
